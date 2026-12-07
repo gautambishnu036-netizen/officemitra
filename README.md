@@ -3,6 +3,9 @@
 <h2 align="center"><a href="https://github.com/gautambishnu036-netizen/officemitra/releases/latest/download/OfficeMitra-Setup.exe">⬇️ Download OfficeMitra for Windows</a></h2>
 <p align="center">Free • Windows 10 / 11 • about 110 MB</p>
 
+<h3 align="center"><a href="https://aayogtayarinepal.com/officemitra/download">📱 Download for Android phone</a></h3>
+<p align="center">Free • Android • about 5 MB • open the downloaded <b>.apk</b> and tap <b>Install</b> (allow <i>Install unknown apps</i> for your browser if asked)</p>
+
 ---
 
 ### How to install (1 minute)
