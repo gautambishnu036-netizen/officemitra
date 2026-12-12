@@ -3,8 +3,9 @@
 <h2 align="center"><a href="https://github.com/gautambishnu036-netizen/officemitra/releases/latest/download/OfficeMitra-Setup.exe">⬇️ Download OfficeMitra for Windows</a></h2>
 <p align="center">Free • Windows 10 / 11 • about 110 MB</p>
 
-<h3 align="center"><a href="https://aayogtayarinepal.com/officemitra/download">📱 Download for Android phone</a></h3>
-<p align="center">Free • Android • about 5 MB • open the downloaded <b>.apk</b> and tap <b>Install</b> (allow <i>Install unknown apps</i> for your browser if asked)</p>
+<h3 align="center"><a href="https://play.google.com/store/apps/details?id=com.officemitra.app">📱 Get OfficeMitra on Google Play</a></h3>
+<p align="center">Free • Android phones • install and update from the Play Store</p>
+<p align="center"><a href="https://play.google.com/store/apps/details?id=com.officemitra.app"><img alt="Get it on Google Play" src="https://play.google.com/intl/en_us/badges/static/images/badges/en_badge_web_generic.png" width="200"></a></p>
 
 ---
 
@@ -21,10 +22,10 @@ OfficeMitra installs by itself, opens, and adds an icon on your desktop.
 Nothing to do. OfficeMitra checks for a new version by itself and shows **Restart** when it is ready.
 
 ### Phone ↔ PC
-Use the same data on your phone and PC: on the PC open **Setup → Sync with phone**, then on the phone **Setup → Sync with PC** and scan the QR code. Both must be on the same Wi-Fi.
+Use the same data on your phone and PC: install OfficeMitra on your phone from **[Google Play](https://play.google.com/store/apps/details?id=com.officemitra.app)**, then on the PC open **Setup → Sync with phone**, and on the phone **Setup → Sync with PC** and scan the QR code. Both must be on the same Wi-Fi.
 
 ### Your data
 Everything you enter stays on your own PC. Uninstalling the app does not delete your data.
 
 ---
-<sub>OfficeMitra is not a government app. It is made by an individual developer and is not affiliated with the Government of Nepal, FCGO (PAMS) or attendance.gov.np.</sub>
+<sub>OfficeMitra is not a government app. It is made by an individual developer and is not affiliated with the Government of Nepal, FCGO (PAMS) or attendance.gov.np. Google Play and the Google Play logo are trademarks of Google LLC.</sub>
